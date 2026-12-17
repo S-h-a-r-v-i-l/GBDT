@@ -18,6 +18,8 @@ add_executable(GBT
     src/main.cpp
     src/Loss.cpp
     src/Binning.cpp
+    src/Splitter.cpp
+    src/Histogram.h
 )
 
 # Warnings: every build

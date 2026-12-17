@@ -1,3 +1,0 @@
-/home/sarwa/projects/gbt/build/CMakeFiles/GBT.dir
-/home/sarwa/projects/gbt/build/CMakeFiles/edit_cache.dir
-/home/sarwa/projects/gbt/build/CMakeFiles/rebuild_cache.dir

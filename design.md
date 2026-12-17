@@ -1,4 +1,3 @@
-
 Responsibilities:
 - Handle bins
 - Handle Gradients and Hessians
@@ -12,10 +11,18 @@ Function tree
 main
 - load_CSV(path): features, y_raw
     - Read CSV, extract columns and reformat to features and y_raw
-- fit_bins(features, num_bins)
-    - make_valuecount_feature(feature)
+- compute_all_feature_edges, bin_all_features: all_feature_edges, all_feature_bin_assignments
+    - make_valuecount_feature
         - takes individual feature row, and condenses into vector of pairs of value and count
-    - 
+    - bin_feature
+        - takes a feature and an edge and describes which bin each value in a feature falls in
+    - compute_feature_edges
+        - Greedily finds the edges for each bin, infinity used as sentinel for last bin
+    - ValueCount
+        - Struct used to represent a value and how many times it appears in the feature
+- get_all_feature_histograms: all_feature_histograms
+    - create_feature_histogram
+        - using the bin_assignmetns of a feature, sum Jet2s, get back vector of Jet2
 
 
 Variable names and meanings:
